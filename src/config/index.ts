@@ -79,7 +79,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Bank Statement Parser",
       summary:
         "Parse your bank statement PDFs safely and copy transactions into your spending tracker spreadsheet.",
-      linkPreview: "https://ryanalvita.com/bank-statement-parser",
+      linkPreview: "https://bankpdftosheet.ryanalvita.com",
       linkSource: "https://github.com/ryanalvita/bank-statement-parser",
       image: "/images/bank-statement-parser.png",
     },
@@ -87,7 +87,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Windrose",
       summary:
         "A straightforward wind rose plot generator tool. Easily generate and download wind rose plot and table in PNG format.",
-      linkPreview: "https://ryanalvita.com/windrose",
+      linkPreview: "https://windrose.ryanalvita.com",
       linkSource: "https://github.com/ryanalvita/windrose",
       image: "/images/windrose.png",
     },
@@ -95,7 +95,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Breakwater Design",
       summary:
         "Design a conceptual breakwater design using user-friendly streamlit app, powered by the open-source breakwater package.",
-      linkPreview: "https://breakwater.streamlit.app/",
+      linkPreview: "https://breakwater.streamlit.app",
       linkSource: "https://github.com/ryanalvita/stramlit_app_breakwater",
       image: "/images/breakwater-design.png",
     },
@@ -103,7 +103,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Burgernomics Salary Converter",
       summary:
         "Convert salary from one country to another using the Big Mac Index.",
-      linkPreview: "https://burgernomics-salary-converter.streamlit.app/",
+      linkPreview: "https://burgernomics-salary-converter.streamlit.app",
       linkSource:
         "https://github.com/ryanalvita/streamlit_app_burgernomics_salary_converter",
       image: "/images/burgernomics-salary-converter.png",
@@ -112,7 +112,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Income Tax Calculator (NL)",
       summary:
         "Calculate your basic income tax (in the Netherlands) in the most simple yet descriptive way.",
-      linkPreview: "https://income-tax-calculator-nl.streamlit.app/",
+      linkPreview: "https://income-tax-calculator-nl.streamlit.app",
       linkSource:
         "https://github.com/ryanalvita/streamlit_app_income_tax_calculator_nl",
       image: "/images/income-tax-calculator-nl.png",
