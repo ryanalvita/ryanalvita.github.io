@@ -84,6 +84,14 @@ export const SITE_CONTENT: SiteContent = {
       image: "/images/bank-statement-parser.png",
     },
     {
+      name: "Appendix",
+      summary:
+        "Turn your images into a captioned MS Word appendix with one figure per page. Set the paper size, image width and caption alignment, and drag to reorder.",
+      linkPreview: "https://appendix.ryanalvita.com",
+      linkSource: "https://github.com/ryanalvita/auto-appendix",
+      image: "/images/appendix.png",
+    },
+    {
       name: "Windrose",
       summary:
         "A straightforward wind rose plot generator tool. Easily generate and download wind rose plot and table in PNG format.",
