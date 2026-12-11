@@ -84,6 +84,14 @@ export const SITE_CONTENT: SiteContent = {
       image: "/images/bank-statement-parser.png",
     },
     {
+      name: "Medicine",
+      summary:
+        "Log whether you took your medicine. Tap each dose as taken or skipped, then see your adherence, streaks and missed doses on a calendar.",
+      linkPreview: "https://medicine.ryanalvita.com",
+      linkSource: "https://github.com/ryanalvita/medicine",
+      image: "/images/medicine.png",
+    },
+    {
       name: "Appendix",
       summary:
         "Turn your images into a captioned MS Word appendix with one figure per page. Set the paper size, image width and caption alignment, and drag to reorder.",
