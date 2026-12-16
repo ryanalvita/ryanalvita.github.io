@@ -79,7 +79,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Bank Statement Parser",
       summary:
         "Parse your bank statement PDFs safely and copy transactions into your spending tracker spreadsheet.",
-      linkPreview: "https://bankpdftosheet.ryanalvita.com",
+      linkPreview: "https://bankpdftosheet.trixig.com",
       linkSource: "https://github.com/ryanalvita/bank-statement-parser",
       image: "/images/bank-statement-parser.png",
     },
@@ -87,7 +87,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Medicine",
       summary:
         "Log whether you took your medicine. Tap each dose as taken or skipped, then see your adherence, streaks and missed doses on a calendar.",
-      linkPreview: "https://medicine.ryanalvita.com",
+      linkPreview: "https://medicine.trixig.com",
       linkSource: "https://github.com/ryanalvita/medicine",
       image: "/images/medicine.png",
     },
@@ -95,7 +95,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Appendix",
       summary:
         "Turn your images into a captioned MS Word appendix with one figure per page. Set the paper size, image width and caption alignment, and drag to reorder.",
-      linkPreview: "https://appendix.ryanalvita.com",
+      linkPreview: "https://appendix.trixig.com",
       linkSource: "https://github.com/ryanalvita/auto-appendix",
       image: "/images/appendix.png",
     },
@@ -103,7 +103,7 @@ export const SITE_CONTENT: SiteContent = {
       name: "Windrose",
       summary:
         "A straightforward wind rose plot generator tool. Easily generate and download wind rose plot and table in PNG format.",
-      linkPreview: "https://windrose.ryanalvita.com",
+      linkPreview: "https://windrose.trixig.com",
       linkSource: "https://github.com/ryanalvita/windrose",
       image: "/images/windrose.png",
     },
